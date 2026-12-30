@@ -5,7 +5,7 @@ Ask your AI assistant about the Canton Network and get answers with sources and 
 ## Try asking
 
 - What happened on Canton this week?
-- What is Canton Coin trading at, and where can I buy it?
+- What is Canton Coin trading at, and how has it moved this month?
 - Which governance proposals are being voted on now?
 - What does Temple do, and why did it choose Canton?
 - Show me open engineering jobs in the Canton ecosystem.
@@ -41,9 +41,22 @@ This gives you the tools without the skills.
 
 ## About the data
 
-Prices and network figures show when they were observed. Old figures are shown as past values with their date. Market data is information, not investment advice.
+Prices and network figures show when they were observed. Old figures are shown as past values with their date. Market data comes from CoinGecko, CCTools and CantonCap, and is information, not investment advice. The plugin cannot trade, sign or move funds.
 
-The server logs which tools are used, the name of the client app, timing and a one-way hash of the IP address. It does not store the text you type.
+## What it runs, sends and stores
+
+The plugin runs no code on your computer. It contains four skills and the address of one server, `https://cantonnews.org/mcp`.
+
+- **Sent to CantonNews:** the arguments of each tool call, such as a search phrase or a project name. CantonNews does not receive the rest of your conversation.
+- **Sent to Google:** search phrases may go to the Google Gemini API, which converts them to numbers so that search can match by meaning.
+- **Stored:** the tool used, the options chosen, the name of the client app, timing, errors and a one-way hash of the IP address that changes every day. The log does not keep the text you type.
+
+## If something does not work
+
+- **No tools appear:** check that the CantonNews connector is turned on, then start a new conversation.
+- **A price or token figure is unavailable:** the outside data source is not responding or has no current value. Try again later, or see the page linked in the answer.
+- **Too many requests:** wait a minute and try again.
+- **Something looks wrong:** [contact CantonNews](https://cantonnews.org/contact) with the question you asked and the date.
 
 ## License
 

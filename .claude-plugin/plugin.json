@@ -1,6 +1,7 @@
 {
   "name": "cantonnews",
-  "version": "1.0.1",
+  "displayName": "CantonNews",
+  "version": "1.0.2",
   "description": "Canton Network news, Canton Coin and network data, governance votes, projects, jobs, events and developer guides from CantonNews, with sources and dates.",
   "author": {
     "name": "CantonNews",
@@ -17,5 +18,9 @@
   ],
   "repository": "https://github.com/cantonarmy77-ux/cantonnews-plugin",
   "privacyPolicyUrl": "https://cantonnews.org/privacy",
+  "termsOfServiceUrl": "https://cantonnews.org/terms",
+  "documentationUrl": "https://cantonnews.org/mcp",
+  "supportUrl": "https://cantonnews.org/contact",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT"
 }
