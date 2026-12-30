@@ -11,24 +11,9 @@ Ask your AI assistant about the Canton Network and get answers with sources and 
 - Show me open engineering jobs in the Canton ecosystem.
 - How do I set up my editor to build on Canton?
 
-## Install
+## How to connect
 
-**Claude Code**
-
-```
-claude plugin marketplace add cantonarmy77-ux/cantonnews-plugin
-claude plugin install cantonnews@cantonnews
-```
-
-**Any assistant that supports remote MCP servers**
-
-Add a custom connector with this address and no authentication:
-
-```
-https://cantonnews.org/mcp
-```
-
-This gives you the tools without the skills.
+The steps for each assistant are on the [CantonNews connection page](https://cantonnews.org/mcp). There is no account or key to set up. An assistant that supports remote connectors can use the same address without the skills.
 
 ## What is included
 
