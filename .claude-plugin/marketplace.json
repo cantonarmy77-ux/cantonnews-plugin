@@ -1,0 +1,14 @@
+{
+  "name": "cantonnews",
+  "owner": {
+    "name": "CantonNews"
+  },
+  "plugins": [
+    {
+      "name": "cantonnews",
+      "source": "./",
+      "description": "Canton Network news, market data, governance, projects and developer guides from CantonNews."
+    }
+  ],
+  "description": "Canton Network news, market data, governance, projects and developer guides from CantonNews."
+}

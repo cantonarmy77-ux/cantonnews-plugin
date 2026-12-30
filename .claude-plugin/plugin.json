@@ -1,0 +1,20 @@
+{
+  "name": "cantonnews",
+  "version": "1.0.0",
+  "description": "Canton Network news, Canton Coin and network data, governance votes, projects, jobs, events and developer guides from CantonNews, with sources and dates.",
+  "author": {
+    "name": "CantonNews",
+    "url": "https://cantonnews.org"
+  },
+  "homepage": "https://cantonnews.org/mcp",
+  "keywords": [
+    "canton",
+    "canton-network",
+    "canton-coin",
+    "daml",
+    "news",
+    "mcp"
+  ],
+  "repository": "https://github.com/cantonarmy77-ux/cantonnews-plugin",
+  "privacyPolicyUrl": "https://cantonnews.org/privacy"
+}

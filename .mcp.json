@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "cantonnews": { "type": "http", "url": "https://cantonnews.org/mcp" }
+  }
+}
