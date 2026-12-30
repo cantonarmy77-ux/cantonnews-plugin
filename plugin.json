@@ -1,8 +1,12 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cantonnews",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Canton Network news, Canton Coin and network data, governance votes, projects, jobs, events and developer guides from CantonNews, with sources and dates.",
-  "author": { "name": "CantonNews", "url": "https://cantonnews.org" },
-  "homepage": "https://cantonnews.org/mcp"
+  "author": {
+    "name": "CantonNews",
+    "url": "https://cantonnews.org"
+  },
+  "homepage": "https://cantonnews.org/mcp",
+  "license": "MIT"
 }

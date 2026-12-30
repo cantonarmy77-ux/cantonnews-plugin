@@ -45,4 +45,8 @@ Prices and network figures show when they were observed. Old figures are shown a
 
 The server logs which tools are used, the name of the client app, timing and a one-way hash of the IP address. It does not store the text you type.
 
+## License
+
+The files in this repository are available under the [MIT License](LICENSE). The license does not cover the CantonNews name and logo, or the articles and data the server returns.
+
 [Editorial policy](https://cantonnews.org/editorial-policy) · [Privacy](https://cantonnews.org/privacy) · [Tool reference](https://cantonnews.org/mcp)
